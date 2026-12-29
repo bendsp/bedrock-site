@@ -19,34 +19,34 @@ const instrumentSerif = Instrument_Serif({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://tracky.desprets.net"),
-  title: "Tracky — Notice where your time goes",
+  metadataBase: new URL("https://bedrock.desprets.net"),
+  title: "Bedrock — Notice where your time goes",
   description:
     "A private, local-first iPhone app for tracking your day and anything else that matters to you.",
-  applicationName: "Tracky",
+  applicationName: "Bedrock",
   icons: {
-    icon: "/tracky-icon.png",
-    apple: "/tracky-icon.png",
+    icon: "/bedrock-icon.png",
+    apple: "/bedrock-icon.png",
   },
   openGraph: {
-    title: "Tracky — Notice where your time goes",
+    title: "Bedrock — Notice where your time goes",
     description:
       "Track what you do, log what matters, and find the patterns hiding in an ordinary day.",
-    url: "https://tracky.desprets.net",
-    siteName: "Tracky",
+    url: "https://bedrock.desprets.net",
+    siteName: "Bedrock",
     type: "website",
     images: [
       {
         url: "/og.png",
         width: 1536,
         height: 1024,
-        alt: "Tracky — Notice where your time goes",
+        alt: "Bedrock — Notice where your time goes",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tracky — Notice where your time goes",
+    title: "Bedrock — Notice where your time goes",
     description:
       "A private, local-first iPhone app for tracking your day and what matters.",
     images: ["/og.png"],

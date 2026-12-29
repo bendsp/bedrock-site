@@ -1,6 +1,6 @@
-# Tracky site
+# Bedrock site
 
-The public landing page for Tracky, a local-first iPhone app for noticing where
+The public landing page for Bedrock, a local-first iPhone app for noticing where
 your time goes and tracking anything that matters to you.
 
 ## Development
@@ -21,8 +21,8 @@ npm run build
 
 ## Deployment
 
-The site is deployed as a standard Next.js service on Railway and served at
-[tracky.desprets.net](https://tracky.desprets.net).
+The site is deployed as a standard Next.js service on Coolify and served at
+[bedrock.desprets.net](https://bedrock.desprets.net).
 
 The app icon used by the site is the native compiled PNG produced from
-Tracky's Icon Composer project, not a separate web recreation.
+Bedrock's Icon Composer project, not a separate web recreation.

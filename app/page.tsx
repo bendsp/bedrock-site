@@ -22,7 +22,7 @@ function AppMark() {
   return (
     <Image
       className="app-mark"
-      src="/tracky-icon.png"
+      src="/bedrock-icon.png"
       alt=""
       width={152}
       height={152}
@@ -62,9 +62,9 @@ export default function Home() {
   return (
     <main>
       <nav className="nav shell" aria-label="Primary navigation">
-        <a className="brand" href="#top" aria-label="Tracky home">
+        <a className="brand" href="#top" aria-label="Bedrock home">
           <AppMark />
-          <span>Tracky</span>
+          <span>Bedrock</span>
         </a>
       </nav>
 
@@ -77,18 +77,18 @@ export default function Home() {
           </p>
         </div>
 
-        <div className="hero-visual" aria-label="Tracky app preview">
+        <div className="hero-visual" aria-label="Bedrock app preview">
           <div className="orb orb-blue" />
           <div className="orb orb-amber" />
           <Phone
             src="/screens/track.jpg"
-            alt="Tracky tracker overview showing Drinking and Meditation"
+            alt="Bedrock tracker overview showing Drinking and Meditation"
             className="phone-primary"
             priority
           />
           <Phone
             src="/screens/history.jpg"
-            alt="Tracky drinking history grouped by date"
+            alt="Bedrock drinking history grouped by date"
             className="phone-secondary"
             priority
           />
@@ -98,11 +98,11 @@ export default function Home() {
       <section className="statement shell" aria-label="Product principle">
         <p>
           Most tracking apps decide what matters before you open them.
-          <span> Tracky starts with you.</span>
+          <span> Bedrock starts with you.</span>
         </p>
       </section>
 
-      <section className="features shell" aria-label="Tracky features">
+      <section className="features shell" aria-label="Bedrock features">
         {features.map((feature) => (
           <article className="feature" key={feature.number}>
             <span className="feature-number">{feature.number}</span>
@@ -117,7 +117,7 @@ export default function Home() {
           <p className="eyebrow">A quieter kind of calendar</p>
           <h2>Your day is more than appointments.</h2>
           <p>
-            Tracky turns the day you actually lived into a simple timeline—work,
+            Bedrock turns the day you actually lived into a simple timeline—work,
             chores, rest, or whatever else belongs there.
           </p>
         </div>
@@ -125,7 +125,7 @@ export default function Home() {
           <div className="day-glow" />
           <Phone
             src="/screens/day.jpg"
-            alt="Tracky day timeline with a compact weekly calendar"
+            alt="Bedrock day timeline with a compact weekly calendar"
             className="phone-day"
           />
         </div>
@@ -136,7 +136,7 @@ export default function Home() {
         <p className="eyebrow">Track less. Notice more.</p>
         <h2>Built to become yours.</h2>
         <p className="closing-copy">
-          Tracky is an independent, local-first iPhone app that respects your
+          Bedrock is an independent, local-first iPhone app that respects your
           privacy.
         </p>
       </section>

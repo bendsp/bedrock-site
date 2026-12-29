@@ -7,7 +7,7 @@ const layoutPath = new URL("../app/layout.tsx", import.meta.url);
 const cssPath = new URL("../app/globals.css", import.meta.url);
 const packagePath = new URL("../package.json", import.meta.url);
 
-test("contains the Tracky landing page content", async () => {
+test("contains the Bedrock landing page content", async () => {
   const [page, layout] = await Promise.all([
     readFile(pagePath, "utf8"),
     readFile(layoutPath, "utf8"),
@@ -24,7 +24,7 @@ test("contains the Tracky landing page content", async () => {
   assert.match(page, /\/screens\/track\.jpg/);
   assert.match(page, /\/screens\/history\.jpg/);
   assert.match(page, /\/screens\/day\.jpg/);
-  assert.match(page, /\/tracky-icon\.png/);
+  assert.match(page, /\/bedrock-icon\.png/);
   assert.doesNotMatch(page, /private beta/i);
   assert.doesNotMatch(page, /Built for iPhone/);
   assert.doesNotMatch(page, /Your life, in your own words/i);
@@ -32,9 +32,9 @@ test("contains the Tracky landing page content", async () => {
   assert.doesNotMatch(page, /Captured in the iOS Simulator/i);
   assert.doesNotMatch(page, /Made in Berlin|©/);
 
-  assert.match(layout, /https:\/\/tracky\.desprets\.net/);
+  assert.match(layout, /https:\/\/bedrock\.desprets\.net/);
   assert.match(layout, /\/og\.png/);
-  assert.match(layout, /\/tracky-icon\.png/);
+  assert.match(layout, /\/bedrock-icon\.png/);
 });
 
 test("uses a standard Next.js Railway-compatible runtime", async () => {
@@ -51,7 +51,7 @@ test("uses a standard Next.js Railway-compatible runtime", async () => {
 
   await Promise.all([
     access(new URL("../public/og.png", import.meta.url)),
-    access(new URL("../public/tracky-icon.png", import.meta.url)),
+    access(new URL("../public/bedrock-icon.png", import.meta.url)),
     access(new URL("../public/screens/track.jpg", import.meta.url)),
     access(new URL("../public/screens/history.jpg", import.meta.url)),
     access(new URL("../public/screens/day.jpg", import.meta.url)),
